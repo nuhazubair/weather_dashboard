@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard + Smart Outdoor Planner</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>🌤️ Weather Dashboard</h1>
+    <p>with Smart Outdoor Planner</p>
+  </header>
+
+  <div class="search">
+    <input id="cityInput" type="text" placeholder="Enter a city, e.g. Dubai">
+    <button id="searchBtn">Search</button>
+    <button id="unitBtn">°F</button>
+  </div>
+
+  <p id="error"></p>
+
+  <section id="current" class="card hidden"></section>
+  <section id="planner" class="card hidden"></section>
+  <section id="forecast" class="hidden"></section>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
